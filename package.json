@@ -1,0 +1,12 @@
+{
+	"type": "module",
+	"dependencies": {
+		"@ogs-gmbh/oxlint-presets": "^1.0.5",
+		"oxlint": "^1.62.0",
+		"oxlint-tsgolint": "^0.22.1",
+		"typescript": "^6.0.3"
+	},
+	"devDependencies": {
+		"@types/node": "^25.6.0"
+	}
+}
